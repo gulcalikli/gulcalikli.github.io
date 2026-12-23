@@ -15,6 +15,8 @@ News
 ======
 <ul>
 
+<li><b>December 2027:</b> Our paper "When Does Repository Context Help? An Empirical Study of LLM-Based Unit Test Generation" with Ijaz Saleem has been accepted at <b>MSR 2027</b> (Core A). The paper is based on Ijaz's undergraduate (Level 4) project. Well done Ijaz!</li>
+
 <li><b>November 2027:</b> Our paper "<a href="https://dl.acm.org/doi/10.1145/3875016">GazeCopilot: Evaluating Novel Gaze-Informed Prompting for AI-Supported
 Code Comprehension and Readability</a>" with Yasmine Elfares and Mohamed Khamis has been accepted at <b>TOSEM Journal</b> This is Yasmine's first (Q1 Journal) leading author paper from the first study she conducted for her PhD thesis (co-superviser: Mohamed Khamis). Great work Yasmine!</li>
 
